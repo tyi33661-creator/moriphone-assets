@@ -1,0 +1,864 @@
+{
+ "图床根": "https://cdn.jsdelivr.net/gh/tyi33661-creator/moriphone-assets@main",
+ "精确匹配": {
+  "艾可菲爱琳": {
+   "图": [
+    "main/艾可菲爱琳/图1.webp",
+    "main/艾可菲爱琳/图2.webp",
+    "main/艾可菲爱琳/图3.webp"
+   ],
+   "头部": "main/艾可菲爱琳/头部.webp",
+   "身体": "main/艾可菲爱琳/身体.webp"
+  },
+  "白川塞西莉亚": {
+   "图": [
+    "main/白川塞西莉亚/图1.webp",
+    "main/白川塞西莉亚/图2.webp",
+    "main/白川塞西莉亚/图3.webp"
+   ],
+   "头部": "main/白川塞西莉亚/头部.webp",
+   "身体": "main/白川塞西莉亚/身体.webp"
+  },
+  "白鸟雪乃": {
+   "图": [
+    "main/白鸟雪乃/图1.webp",
+    "main/白鸟雪乃/图2.webp",
+    "main/白鸟雪乃/图3.webp"
+   ],
+   "头部": "main/白鸟雪乃/头部.webp",
+   "身体": "main/白鸟雪乃/身体.webp"
+  },
+  "海拉芬里尔": {
+   "图": [
+    "main/海拉芬里尔/图1.webp",
+    "main/海拉芬里尔/图2.webp",
+    "main/海拉芬里尔/图3.webp"
+   ],
+   "头部": "main/海拉芬里尔/头部.webp",
+   "身体": "main/海拉芬里尔/身体.webp"
+  },
+  "红莲": {
+   "图": [
+    "main/红莲/图1.webp",
+    "main/红莲/图2.webp",
+    "main/红莲/图3.webp"
+   ],
+   "头部": "main/红莲/头部.webp",
+   "身体": "main/红莲/身体.webp"
+  },
+  "加藤美鹤": {
+   "图": [
+    "main/加藤美鹤/图1.webp",
+    "main/加藤美鹤/图2.webp",
+    "main/加藤美鹤/图3.webp"
+   ],
+   "头部": "main/加藤美鹤/头部.webp",
+   "身体": "main/加藤美鹤/身体.webp"
+  },
+  "九条绫音": {
+   "图": [
+    "main/九条绫音/图1.webp",
+    "main/九条绫音/图2.webp",
+    "main/九条绫音/图3.webp"
+   ],
+   "头部": "main/九条绫音/头部.webp",
+   "身体": "main/九条绫音/身体.webp"
+  },
+  "冷太阳": {
+   "图": [
+    "main/冷太阳/图1.webp",
+    "main/冷太阳/图2.webp",
+    "main/冷太阳/图3.webp"
+   ],
+   "头部": "main/冷太阳/头部.webp",
+   "身体": "main/冷太阳/身体.webp"
+  },
+  "龙玉娇": {
+   "图": [
+    "main/龙玉娇/图1.webp",
+    "main/龙玉娇/图2.webp",
+    "main/龙玉娇/图3.webp"
+   ],
+   "头部": "main/龙玉娇/头部.webp",
+   "身体": "main/龙玉娇/身体.webp"
+  },
+  "露娜": {
+   "图": [
+    "main/露娜/图1.webp",
+    "main/露娜/图2.webp",
+    "main/露娜/图3.webp"
+   ],
+   "头部": "main/露娜/头部.webp",
+   "身体": "main/露娜/身体.webp"
+  },
+  "泡面": {
+   "图": [
+    "main/泡面/图1.webp",
+    "main/泡面/图2.webp",
+    "main/泡面/图3.webp"
+   ],
+   "头部": "main/泡面/头部.webp",
+   "身体": "main/泡面/身体.webp"
+  },
+  "珊瑚克劳迪娅": {
+   "图": [
+    "main/珊瑚克劳迪娅/图1.webp",
+    "main/珊瑚克劳迪娅/图2.webp",
+    "main/珊瑚克劳迪娅/图3.webp"
+   ],
+   "头部": "main/珊瑚克劳迪娅/头部.webp",
+   "身体": "main/珊瑚克劳迪娅/身体.webp"
+  },
+  "神崎凛": {
+   "图": [
+    "main/神崎凛/图1.webp",
+    "main/神崎凛/图2.webp",
+    "main/神崎凛/图3.webp"
+   ],
+   "头部": "main/神崎凛/头部.webp",
+   "身体": "main/神崎凛/身体.webp"
+  },
+  "苏瑾瑜": {
+   "图": [
+    "main/苏瑾瑜/图1.webp",
+    "main/苏瑾瑜/图2.webp",
+    "main/苏瑾瑜/图3.webp"
+   ],
+   "头部": "main/苏瑾瑜/头部.webp",
+   "身体": "main/苏瑾瑜/身体.webp"
+  },
+  "苏晚晴": {
+   "图": [
+    "main/苏晚晴/图1.webp",
+    "main/苏晚晴/图2.webp",
+    "main/苏晚晴/图3.webp"
+   ],
+   "头部": "main/苏晚晴/头部.webp",
+   "身体": "main/苏晚晴/身体.webp"
+  },
+  "五十岚美月": {
+   "图": [
+    "main/五十岚美月/图1.webp",
+    "main/五十岚美月/图2.webp",
+    "main/五十岚美月/图3.webp"
+   ],
+   "头部": "main/五十岚美月/头部.webp",
+   "身体": "main/五十岚美月/身体.webp"
+  },
+  "肖慧心": {
+   "图": [
+    "main/肖慧心/图1.webp",
+    "main/肖慧心/图2.webp",
+    "main/肖慧心/图3.webp"
+   ],
+   "头部": "main/肖慧心/头部.webp",
+   "身体": "main/肖慧心/身体.webp"
+  },
+  "星宫绘里香": {
+   "图": [
+    "main/星宫绘里香/图1.webp",
+    "main/星宫绘里香/图2.webp",
+    "main/星宫绘里香/图3.webp"
+   ],
+   "头部": "main/星宫绘里香/头部.webp",
+   "身体": "main/星宫绘里香/身体.webp"
+  },
+  "星野琉璃": {
+   "图": [
+    "main/星野琉璃/图1.webp",
+    "main/星野琉璃/图2.webp",
+    "main/星野琉璃/图3.webp"
+   ],
+   "头部": "main/星野琉璃/头部.webp",
+   "身体": "main/星野琉璃/身体.webp"
+  },
+  "西园寺丽华": {
+   "图": [
+    "main/西园寺丽华/图1.webp",
+    "main/西园寺丽华/图2.webp",
+    "main/西园寺丽华/图3.webp"
+   ],
+   "头部": "main/西园寺丽华/头部.webp",
+   "身体": "main/西园寺丽华/身体.webp"
+  },
+  "玄天月": {
+   "图": [
+    "main/玄天月/图1.webp",
+    "main/玄天月/图2.webp",
+    "main/玄天月/图3.webp"
+   ],
+   "头部": "main/玄天月/头部.webp",
+   "身体": "main/玄天月/身体.webp"
+  },
+  "鱼蛋": {
+   "图": [
+    "main/鱼蛋/图1.webp",
+    "main/鱼蛋/图2.webp",
+    "main/鱼蛋/图3.webp"
+   ],
+   "头部": "main/鱼蛋/头部.webp",
+   "身体": "main/鱼蛋/身体.webp"
+  },
+  "叶月希尔芙": {
+   "图": [
+    "main/叶月希尔芙/图1.webp",
+    "main/叶月希尔芙/图2.webp",
+    "main/叶月希尔芙/图3.webp"
+   ],
+   "头部": "main/叶月希尔芙/头部.webp",
+   "身体": "main/叶月希尔芙/身体.webp"
+  },
+  "柚木奈子": {
+   "图": [
+    "main/柚木奈子/图1.webp",
+    "main/柚木奈子/图2.webp",
+    "main/柚木奈子/图3.webp"
+   ],
+   "头部": "main/柚木奈子/头部.webp",
+   "身体": "main/柚木奈子/身体.webp"
+  },
+  "夜刃": {
+   "图": [
+    "main/夜刃/图1.webp",
+    "main/夜刃/图2.webp",
+    "main/夜刃/图3.webp"
+   ],
+   "头部": "main/夜刃/头部.webp",
+   "身体": "main/夜刃/身体.webp"
+  },
+  "月僧美咲": {
+   "图": [
+    "main/月僧美咲/图1.webp",
+    "main/月僧美咲/图2.webp",
+    "main/月僧美咲/图3.webp"
+   ],
+   "头部": "main/月僧美咲/头部.webp",
+   "身体": "main/月僧美咲/身体.webp"
+  },
+  "椎名凛音": {
+   "图": [
+    "main/椎名凛音/图1.webp",
+    "main/椎名凛音/图2.webp",
+    "main/椎名凛音/图3.webp"
+   ],
+   "头部": "main/椎名凛音/头部.webp",
+   "身体": "main/椎名凛音/身体.webp"
+  }
+ },
+ "通用": {
+  "四肢_角色": "fixed/四肢_角色.webp",
+  "四肢_随机": "fixed/四肢_随机.webp",
+  "头部_随机": "fixed/头部_随机.webp",
+  "身体_随机": "fixed/身体_随机.webp"
+ },
+ "人类, 小": [
+  "random/人类_小_1.webp",
+  "random/人类_小_2.webp",
+  "random/人类_小_3.webp",
+  "random/人类_小_4.webp",
+  "random/人类_小_5.webp",
+  "random/人类_小_6.webp",
+  "random/人类_小_7.webp"
+ ],
+ "人类, 中": [
+  "random/人类_中_1.webp",
+  "random/人类_中_2.webp",
+  "random/人类_中_3.webp",
+  "random/人类_中_4.webp",
+  "random/人类_中_5.webp",
+  "random/人类_中_6.webp",
+  "random/人类_中_7.webp"
+ ],
+ "人类, 大": [
+  "random/人类_大_1.webp",
+  "random/人类_大_2.webp",
+  "random/人类_大_3.webp",
+  "random/人类_大_4.webp",
+  "random/人类_大_5.webp",
+  "random/人类_大_6.webp",
+  "random/人类_大_7.webp"
+ ],
+ "狐族, 小": [
+  "random/狐族_小_1.webp",
+  "random/狐族_小_2.webp",
+  "random/狐族_小_3.webp",
+  "random/狐族_小_4.webp",
+  "random/狐族_小_5.webp",
+  "random/狐族_小_6.webp",
+  "random/狐族_小_7.webp"
+ ],
+ "狐族, 中": [
+  "random/狐族_中_1.webp",
+  "random/狐族_中_2.webp",
+  "random/狐族_中_3.webp",
+  "random/狐族_中_4.webp",
+  "random/狐族_中_5.webp",
+  "random/狐族_中_6.webp",
+  "random/狐族_中_7.webp"
+ ],
+ "狐族, 大": [
+  "random/狐族_大_1.webp",
+  "random/狐族_大_2.webp",
+  "random/狐族_大_3.webp",
+  "random/狐族_大_4.webp",
+  "random/狐族_大_5.webp",
+  "random/狐族_大_6.webp",
+  "random/狐族_大_7.webp"
+ ],
+ "狼族, 小": [
+  "random/狼族_小_1.webp",
+  "random/狼族_小_2.webp",
+  "random/狼族_小_3.webp",
+  "random/狼族_小_4.webp",
+  "random/狼族_小_5.webp",
+  "random/狼族_小_6.webp",
+  "random/狼族_小_7.webp"
+ ],
+ "狼族, 中": [
+  "random/狼族_中_1.webp",
+  "random/狼族_中_2.webp",
+  "random/狼族_中_3.webp",
+  "random/狼族_中_4.webp",
+  "random/狼族_中_5.webp",
+  "random/狼族_中_6.webp",
+  "random/狼族_中_7.webp"
+ ],
+ "狼族, 大": [
+  "random/狼族_大_1.webp",
+  "random/狼族_大_2.webp",
+  "random/狼族_大_3.webp",
+  "random/狼族_大_4.webp",
+  "random/狼族_大_5.webp",
+  "random/狼族_大_6.webp",
+  "random/狼族_大_7.webp"
+ ],
+ "猫族, 小": [
+  "random/猫族_小_1.webp",
+  "random/猫族_小_2.webp",
+  "random/猫族_小_3.webp",
+  "random/猫族_小_4.webp",
+  "random/猫族_小_5.webp",
+  "random/猫族_小_6.webp",
+  "random/猫族_小_7.webp"
+ ],
+ "猫族, 中": [
+  "random/猫族_中_1.webp",
+  "random/猫族_中_2.webp",
+  "random/猫族_中_3.webp",
+  "random/猫族_中_4.webp",
+  "random/猫族_中_5.webp",
+  "random/猫族_中_6.webp",
+  "random/猫族_中_7.webp"
+ ],
+ "猫族, 大": [
+  "random/猫族_大_1.webp",
+  "random/猫族_大_2.webp",
+  "random/猫族_大_3.webp",
+  "random/猫族_大_4.webp",
+  "random/猫族_大_5.webp",
+  "random/猫族_大_6.webp",
+  "random/猫族_大_7.webp"
+ ],
+ "垂耳兔族, 小": [
+  "random/垂耳兔族_小_1.webp",
+  "random/垂耳兔族_小_2.webp",
+  "random/垂耳兔族_小_3.webp",
+  "random/垂耳兔族_小_4.webp",
+  "random/垂耳兔族_小_5.webp",
+  "random/垂耳兔族_小_6.webp",
+  "random/垂耳兔族_小_7.webp"
+ ],
+ "垂耳兔族, 中": [
+  "random/垂耳兔族_中_1.webp",
+  "random/垂耳兔族_中_2.webp",
+  "random/垂耳兔族_中_3.webp",
+  "random/垂耳兔族_中_4.webp",
+  "random/垂耳兔族_中_5.webp",
+  "random/垂耳兔族_中_6.webp",
+  "random/垂耳兔族_中_7.webp"
+ ],
+ "垂耳兔族, 大": [
+  "random/垂耳兔族_大_1.webp",
+  "random/垂耳兔族_大_2.webp",
+  "random/垂耳兔族_大_3.webp",
+  "random/垂耳兔族_大_4.webp",
+  "random/垂耳兔族_大_5.webp",
+  "random/垂耳兔族_大_6.webp",
+  "random/垂耳兔族_大_7.webp"
+ ],
+ "西方龙族, 小": [
+  "random/西方龙族_小_1.webp",
+  "random/西方龙族_小_2.webp",
+  "random/西方龙族_小_3.webp",
+  "random/西方龙族_小_4.webp",
+  "random/西方龙族_小_5.webp",
+  "random/西方龙族_小_6.webp",
+  "random/西方龙族_小_7.webp"
+ ],
+ "西方龙族, 中": [
+  "random/西方龙族_中_1.webp",
+  "random/西方龙族_中_2.webp",
+  "random/西方龙族_中_3.webp",
+  "random/西方龙族_中_4.webp",
+  "random/西方龙族_中_5.webp",
+  "random/西方龙族_中_6.webp",
+  "random/西方龙族_中_7.webp"
+ ],
+ "西方龙族, 大": [
+  "random/西方龙族_大_1.webp",
+  "random/西方龙族_大_2.webp",
+  "random/西方龙族_大_3.webp",
+  "random/西方龙族_大_4.webp",
+  "random/西方龙族_大_5.webp",
+  "random/西方龙族_大_6.webp",
+  "random/西方龙族_大_7.webp"
+ ],
+ "东方龙族, 小": [
+  "random/东方龙族_小_1.webp",
+  "random/东方龙族_小_2.webp",
+  "random/东方龙族_小_3.webp",
+  "random/东方龙族_小_4.webp",
+  "random/东方龙族_小_5.webp",
+  "random/东方龙族_小_6.webp",
+  "random/东方龙族_小_7.webp"
+ ],
+ "东方龙族, 中": [
+  "random/东方龙族_中_1.webp",
+  "random/东方龙族_中_2.webp",
+  "random/东方龙族_中_3.webp",
+  "random/东方龙族_中_4.webp",
+  "random/东方龙族_中_5.webp",
+  "random/东方龙族_中_6.webp",
+  "random/东方龙族_中_7.webp"
+ ],
+ "东方龙族, 大": [
+  "random/东方龙族_大_1.webp",
+  "random/东方龙族_大_2.webp",
+  "random/东方龙族_大_3.webp",
+  "random/东方龙族_大_4.webp",
+  "random/东方龙族_大_5.webp",
+  "random/东方龙族_大_6.webp",
+  "random/东方龙族_大_7.webp"
+ ],
+ "奶牛族, 小": [
+  "random/奶牛族_小_1.webp",
+  "random/奶牛族_小_2.webp",
+  "random/奶牛族_小_3.webp",
+  "random/奶牛族_小_4.webp",
+  "random/奶牛族_小_5.webp",
+  "random/奶牛族_小_6.webp",
+  "random/奶牛族_小_7.webp"
+ ],
+ "奶牛族, 中": [
+  "random/奶牛族_中_1.webp",
+  "random/奶牛族_中_2.webp",
+  "random/奶牛族_中_3.webp",
+  "random/奶牛族_中_4.webp",
+  "random/奶牛族_中_5.webp",
+  "random/奶牛族_中_6.webp",
+  "random/奶牛族_中_7.webp"
+ ],
+ "奶牛族, 大": [
+  "random/奶牛族_大_1.webp",
+  "random/奶牛族_大_2.webp",
+  "random/奶牛族_大_3.webp",
+  "random/奶牛族_大_4.webp",
+  "random/奶牛族_大_5.webp",
+  "random/奶牛族_大_6.webp",
+  "random/奶牛族_大_7.webp"
+ ],
+ "精灵族, 小": [
+  "random/精灵族_小_1.webp",
+  "random/精灵族_小_2.webp",
+  "random/精灵族_小_3.webp",
+  "random/精灵族_小_4.webp",
+  "random/精灵族_小_5.webp",
+  "random/精灵族_小_6.webp",
+  "random/精灵族_小_7.webp"
+ ],
+ "精灵族, 中": [
+  "random/精灵族_中_1.webp",
+  "random/精灵族_中_2.webp",
+  "random/精灵族_中_3.webp",
+  "random/精灵族_中_4.webp",
+  "random/精灵族_中_5.webp",
+  "random/精灵族_中_6.webp",
+  "random/精灵族_中_7.webp"
+ ],
+ "精灵族, 大": [
+  "random/精灵族_大_1.webp",
+  "random/精灵族_大_2.webp",
+  "random/精灵族_大_3.webp",
+  "random/精灵族_大_4.webp",
+  "random/精灵族_大_5.webp",
+  "random/精灵族_大_6.webp",
+  "random/精灵族_大_7.webp"
+ ],
+ "天使族, 小": [
+  "random/天使族_小_1.webp",
+  "random/天使族_小_2.webp",
+  "random/天使族_小_3.webp",
+  "random/天使族_小_4.webp",
+  "random/天使族_小_5.webp",
+  "random/天使族_小_6.webp",
+  "random/天使族_小_7.webp"
+ ],
+ "天使族, 中": [
+  "random/天使族_中_1.webp",
+  "random/天使族_中_2.webp",
+  "random/天使族_中_3.webp",
+  "random/天使族_中_4.webp",
+  "random/天使族_中_5.webp",
+  "random/天使族_中_6.webp",
+  "random/天使族_中_7.webp"
+ ],
+ "天使族, 大": [
+  "random/天使族_大_1.webp",
+  "random/天使族_大_2.webp",
+  "random/天使族_大_3.webp",
+  "random/天使族_大_4.webp",
+  "random/天使族_大_5.webp",
+  "random/天使族_大_6.webp",
+  "random/天使族_大_7.webp"
+ ],
+ "魅魔族, 小": [
+  "random/魅魔族_小_1.webp",
+  "random/魅魔族_小_2.webp",
+  "random/魅魔族_小_3.webp",
+  "random/魅魔族_小_4.webp",
+  "random/魅魔族_小_5.webp",
+  "random/魅魔族_小_6.webp",
+  "random/魅魔族_小_7.webp"
+ ],
+ "魅魔族, 中": [
+  "random/魅魔族_中_1.webp",
+  "random/魅魔族_中_2.webp",
+  "random/魅魔族_中_3.webp",
+  "random/魅魔族_中_4.webp",
+  "random/魅魔族_中_5.webp",
+  "random/魅魔族_中_6.webp",
+  "random/魅魔族_中_7.webp"
+ ],
+ "魅魔族, 大": [
+  "random/魅魔族_大_1.webp",
+  "random/魅魔族_大_2.webp",
+  "random/魅魔族_大_3.webp",
+  "random/魅魔族_大_4.webp",
+  "random/魅魔族_大_5.webp",
+  "random/魅魔族_大_6.webp",
+  "random/魅魔族_大_7.webp"
+ ],
+ "鲛人族, 小": [
+  "random/鲛人族_小_1.webp",
+  "random/鲛人族_小_2.webp",
+  "random/鲛人族_小_3.webp",
+  "random/鲛人族_小_4.webp",
+  "random/鲛人族_小_5.webp",
+  "random/鲛人族_小_6.webp",
+  "random/鲛人族_小_7.webp"
+ ],
+ "鲛人族, 中": [
+  "random/鲛人族_中_1.webp",
+  "random/鲛人族_中_2.webp",
+  "random/鲛人族_中_3.webp",
+  "random/鲛人族_中_4.webp",
+  "random/鲛人族_中_5.webp",
+  "random/鲛人族_中_6.webp",
+  "random/鲛人族_中_7.webp"
+ ],
+ "鲛人族, 大": [
+  "random/鲛人族_大_1.webp",
+  "random/鲛人族_大_2.webp",
+  "random/鲛人族_大_3.webp",
+  "random/鲛人族_大_4.webp",
+  "random/鲛人族_大_5.webp",
+  "random/鲛人族_大_6.webp",
+  "random/鲛人族_大_7.webp"
+ ],
+ "虎族, 小": [
+  "random/虎族_小_1.webp",
+  "random/虎族_小_2.webp",
+  "random/虎族_小_3.webp",
+  "random/虎族_小_4.webp",
+  "random/虎族_小_5.webp",
+  "random/虎族_小_6.webp",
+  "random/虎族_小_7.webp"
+ ],
+ "虎族, 中": [
+  "random/虎族_中_1.webp",
+  "random/虎族_中_2.webp",
+  "random/虎族_中_3.webp",
+  "random/虎族_中_4.webp",
+  "random/虎族_中_5.webp",
+  "random/虎族_中_6.webp",
+  "random/虎族_中_7.webp"
+ ],
+ "虎族, 大": [
+  "random/虎族_大_1.webp",
+  "random/虎族_大_2.webp",
+  "random/虎族_大_3.webp",
+  "random/虎族_大_4.webp",
+  "random/虎族_大_5.webp",
+  "random/虎族_大_6.webp",
+  "random/虎族_大_7.webp"
+ ],
+ "羊族·盘羊角, 小": [
+  "random/羊族·盘羊角_小_1.webp",
+  "random/羊族·盘羊角_小_2.webp",
+  "random/羊族·盘羊角_小_3.webp",
+  "random/羊族·盘羊角_小_4.webp",
+  "random/羊族·盘羊角_小_5.webp",
+  "random/羊族·盘羊角_小_6.webp",
+  "random/羊族·盘羊角_小_7.webp"
+ ],
+ "羊族·盘羊角, 中": [
+  "random/羊族·盘羊角_中_1.webp",
+  "random/羊族·盘羊角_中_2.webp",
+  "random/羊族·盘羊角_中_3.webp",
+  "random/羊族·盘羊角_中_4.webp",
+  "random/羊族·盘羊角_中_5.webp",
+  "random/羊族·盘羊角_中_6.webp",
+  "random/羊族·盘羊角_中_7.webp"
+ ],
+ "羊族·盘羊角, 大": [
+  "random/羊族·盘羊角_大_1.webp",
+  "random/羊族·盘羊角_大_2.webp",
+  "random/羊族·盘羊角_大_3.webp",
+  "random/羊族·盘羊角_大_4.webp",
+  "random/羊族·盘羊角_大_5.webp",
+  "random/羊族·盘羊角_大_6.webp",
+  "random/羊族·盘羊角_大_7.webp"
+ ],
+ "羊族·绵羊角, 小": [
+  "random/羊族·绵羊角_小_1.webp",
+  "random/羊族·绵羊角_小_2.webp",
+  "random/羊族·绵羊角_小_3.webp",
+  "random/羊族·绵羊角_小_4.webp",
+  "random/羊族·绵羊角_小_5.webp",
+  "random/羊族·绵羊角_小_6.webp",
+  "random/羊族·绵羊角_小_7.webp"
+ ],
+ "羊族·绵羊角, 中": [
+  "random/羊族·绵羊角_中_1.webp",
+  "random/羊族·绵羊角_中_2.webp",
+  "random/羊族·绵羊角_中_3.webp",
+  "random/羊族·绵羊角_中_4.webp",
+  "random/羊族·绵羊角_中_5.webp",
+  "random/羊族·绵羊角_中_6.webp",
+  "random/羊族·绵羊角_中_7.webp"
+ ],
+ "羊族·绵羊角, 大": [
+  "random/羊族·绵羊角_大_1.webp",
+  "random/羊族·绵羊角_大_2.webp",
+  "random/羊族·绵羊角_大_3.webp",
+  "random/羊族·绵羊角_大_4.webp",
+  "random/羊族·绵羊角_大_5.webp",
+  "random/羊族·绵羊角_大_6.webp",
+  "random/羊族·绵羊角_大_7.webp"
+ ],
+ "狗族, 小": [
+  "random/狗族_小_1.webp",
+  "random/狗族_小_2.webp",
+  "random/狗族_小_3.webp",
+  "random/狗族_小_4.webp",
+  "random/狗族_小_5.webp",
+  "random/狗族_小_6.webp",
+  "random/狗族_小_7.webp"
+ ],
+ "狗族, 中": [
+  "random/狗族_中_1.webp",
+  "random/狗族_中_2.webp",
+  "random/狗族_中_3.webp",
+  "random/狗族_中_4.webp",
+  "random/狗族_中_5.webp",
+  "random/狗族_中_6.webp",
+  "random/狗族_中_7.webp"
+ ],
+ "狗族, 大": [
+  "random/狗族_大_1.webp",
+  "random/狗族_大_2.webp",
+  "random/狗族_大_3.webp",
+  "random/狗族_大_4.webp",
+  "random/狗族_大_5.webp",
+  "random/狗族_大_6.webp",
+  "random/狗族_大_7.webp"
+ ],
+ "虎鲸族, 小": [
+  "random/虎鲸族_小_1.webp",
+  "random/虎鲸族_小_2.webp",
+  "random/虎鲸族_小_3.webp",
+  "random/虎鲸族_小_4.webp",
+  "random/虎鲸族_小_5.webp",
+  "random/虎鲸族_小_6.webp",
+  "random/虎鲸族_小_7.webp"
+ ],
+ "虎鲸族, 中": [
+  "random/虎鲸族_中_1.webp",
+  "random/虎鲸族_中_2.webp",
+  "random/虎鲸族_中_3.webp",
+  "random/虎鲸族_中_4.webp",
+  "random/虎鲸族_中_5.webp",
+  "random/虎鲸族_中_6.webp",
+  "random/虎鲸族_中_7.webp"
+ ],
+ "虎鲸族, 大": [
+  "random/虎鲸族_大_1.webp",
+  "random/虎鲸族_大_2.webp",
+  "random/虎鲸族_大_3.webp",
+  "random/虎鲸族_大_4.webp",
+  "random/虎鲸族_大_5.webp",
+  "random/虎鲸族_大_6.webp",
+  "random/虎鲸族_大_7.webp"
+ ],
+ "鬼族, 小": [
+  "random/鬼族_小_1.webp",
+  "random/鬼族_小_2.webp",
+  "random/鬼族_小_3.webp",
+  "random/鬼族_小_4.webp",
+  "random/鬼族_小_5.webp",
+  "random/鬼族_小_6.webp",
+  "random/鬼族_小_7.webp"
+ ],
+ "鬼族, 中": [
+  "random/鬼族_中_1.webp",
+  "random/鬼族_中_2.webp",
+  "random/鬼族_中_3.webp",
+  "random/鬼族_中_4.webp",
+  "random/鬼族_中_5.webp",
+  "random/鬼族_中_6.webp",
+  "random/鬼族_中_7.webp"
+ ],
+ "鬼族, 大": [
+  "random/鬼族_大_1.webp",
+  "random/鬼族_大_2.webp",
+  "random/鬼族_大_3.webp",
+  "random/鬼族_大_4.webp",
+  "random/鬼族_大_5.webp",
+  "random/鬼族_大_6.webp",
+  "random/鬼族_大_7.webp"
+ ],
+ "兔族, 小": [
+  "random/垂耳兔族_小_1.webp",
+  "random/垂耳兔族_小_2.webp",
+  "random/垂耳兔族_小_3.webp",
+  "random/垂耳兔族_小_4.webp",
+  "random/垂耳兔族_小_5.webp",
+  "random/垂耳兔族_小_6.webp",
+  "random/垂耳兔族_小_7.webp"
+ ],
+ "兔族, 中": [
+  "random/垂耳兔族_中_1.webp",
+  "random/垂耳兔族_中_2.webp",
+  "random/垂耳兔族_中_3.webp",
+  "random/垂耳兔族_中_4.webp",
+  "random/垂耳兔族_中_5.webp",
+  "random/垂耳兔族_中_6.webp",
+  "random/垂耳兔族_中_7.webp"
+ ],
+ "兔族, 大": [
+  "random/垂耳兔族_大_1.webp",
+  "random/垂耳兔族_大_2.webp",
+  "random/垂耳兔族_大_3.webp",
+  "random/垂耳兔族_大_4.webp",
+  "random/垂耳兔族_大_5.webp",
+  "random/垂耳兔族_大_6.webp",
+  "random/垂耳兔族_大_7.webp"
+ ],
+ "羊族, 小": [
+  "random/羊族·盘羊角_小_1.webp",
+  "random/羊族·盘羊角_小_2.webp",
+  "random/羊族·盘羊角_小_3.webp",
+  "random/羊族·盘羊角_小_4.webp",
+  "random/羊族·盘羊角_小_5.webp",
+  "random/羊族·盘羊角_小_6.webp",
+  "random/羊族·盘羊角_小_7.webp",
+  "random/羊族·绵羊角_小_1.webp",
+  "random/羊族·绵羊角_小_2.webp",
+  "random/羊族·绵羊角_小_3.webp",
+  "random/羊族·绵羊角_小_4.webp",
+  "random/羊族·绵羊角_小_5.webp",
+  "random/羊族·绵羊角_小_6.webp",
+  "random/羊族·绵羊角_小_7.webp"
+ ],
+ "羊族, 中": [
+  "random/羊族·盘羊角_中_1.webp",
+  "random/羊族·盘羊角_中_2.webp",
+  "random/羊族·盘羊角_中_3.webp",
+  "random/羊族·盘羊角_中_4.webp",
+  "random/羊族·盘羊角_中_5.webp",
+  "random/羊族·盘羊角_中_6.webp",
+  "random/羊族·盘羊角_中_7.webp",
+  "random/羊族·绵羊角_中_1.webp",
+  "random/羊族·绵羊角_中_2.webp",
+  "random/羊族·绵羊角_中_3.webp",
+  "random/羊族·绵羊角_中_4.webp",
+  "random/羊族·绵羊角_中_5.webp",
+  "random/羊族·绵羊角_中_6.webp",
+  "random/羊族·绵羊角_中_7.webp"
+ ],
+ "羊族, 大": [
+  "random/羊族·盘羊角_大_1.webp",
+  "random/羊族·盘羊角_大_2.webp",
+  "random/羊族·盘羊角_大_3.webp",
+  "random/羊族·盘羊角_大_4.webp",
+  "random/羊族·盘羊角_大_5.webp",
+  "random/羊族·盘羊角_大_6.webp",
+  "random/羊族·盘羊角_大_7.webp",
+  "random/羊族·绵羊角_大_1.webp",
+  "random/羊族·绵羊角_大_2.webp",
+  "random/羊族·绵羊角_大_3.webp",
+  "random/羊族·绵羊角_大_4.webp",
+  "random/羊族·绵羊角_大_5.webp",
+  "random/羊族·绵羊角_大_6.webp",
+  "random/羊族·绵羊角_大_7.webp"
+ ],
+ "龙族, 小": [
+  "random/西方龙族_小_1.webp",
+  "random/西方龙族_小_2.webp",
+  "random/西方龙族_小_3.webp",
+  "random/西方龙族_小_4.webp",
+  "random/西方龙族_小_5.webp",
+  "random/西方龙族_小_6.webp",
+  "random/西方龙族_小_7.webp",
+  "random/东方龙族_小_1.webp",
+  "random/东方龙族_小_2.webp",
+  "random/东方龙族_小_3.webp",
+  "random/东方龙族_小_4.webp",
+  "random/东方龙族_小_5.webp",
+  "random/东方龙族_小_6.webp",
+  "random/东方龙族_小_7.webp"
+ ],
+ "龙族, 中": [
+  "random/西方龙族_中_1.webp",
+  "random/西方龙族_中_2.webp",
+  "random/西方龙族_中_3.webp",
+  "random/西方龙族_中_4.webp",
+  "random/西方龙族_中_5.webp",
+  "random/西方龙族_中_6.webp",
+  "random/西方龙族_中_7.webp",
+  "random/东方龙族_中_1.webp",
+  "random/东方龙族_中_2.webp",
+  "random/东方龙族_中_3.webp",
+  "random/东方龙族_中_4.webp",
+  "random/东方龙族_中_5.webp",
+  "random/东方龙族_中_6.webp",
+  "random/东方龙族_中_7.webp"
+ ],
+ "龙族, 大": [
+  "random/西方龙族_大_1.webp",
+  "random/西方龙族_大_2.webp",
+  "random/西方龙族_大_3.webp",
+  "random/西方龙族_大_4.webp",
+  "random/西方龙族_大_5.webp",
+  "random/西方龙族_大_6.webp",
+  "random/西方龙族_大_7.webp",
+  "random/东方龙族_大_1.webp",
+  "random/东方龙族_大_2.webp",
+  "random/东方龙族_大_3.webp",
+  "random/东方龙族_大_4.webp",
+  "random/东方龙族_大_5.webp",
+  "random/东方龙族_大_6.webp",
+  "random/东方龙族_大_7.webp"
+ ],
+ "无匹配": []
+}
